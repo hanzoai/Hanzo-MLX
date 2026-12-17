@@ -14,7 +14,7 @@ jobs:
   # be imported or exercised here. What is checkable without the accelerator is
   # that every module still compiles and the package metadata is well formed.
   check:
-    runs-on: [hanzo-build-linux-amd64]
+    runs-on: [linux-amd64]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
